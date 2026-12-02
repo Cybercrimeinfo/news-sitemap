@@ -3,38 +3,14 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
-    <loc>https://www.ccinfo.nl/journaal/3468035_s03e18-ai-agenten-bij-vlaamse-gemeenten-en-het-divd</loc>
+    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3475282_ketenlek-als-je-gegevens-lekken-bij-een-onbekend-bedrijf</loc>
     <news:news>
       <news:publication>
         <news:name>Cybercrimeinfo</news:name>
         <news:language>nl</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>S03E18: AI agenten bij Vlaamse gemeenten en het DIVD</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/malafide-websites/3466028_black-friday-zo-herken-je-een-nepwebshop-voor-je-betaalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Black Friday, zo herken je een nepwebshop vóór je betaalt</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3464485_verdachte-gezocht-na-oplichting-door-nepagent-in-beek</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-25</news:publication_date>
-      <news:title>Verdachte gezocht na oplichting door nepagent in Beek</news:title>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Ketenlek, als je gegevens lekken bij een onbekend bedrijf</news:title>
     </news:news>
   </url>
 
