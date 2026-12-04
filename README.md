@@ -2,7 +2,7 @@
 
 Automatisch gegenereerde Google News Sitemap voor [ccinfo.nl](https://www.ccinfo.nl).
 
-**Laatste update:** 03-12-2026 12:37
+**Laatste update:** 04-12-2026 17:01
 
 ## URL
 
