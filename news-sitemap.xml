@@ -3,38 +3,14 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
-    <loc>https://www.ccinfo.nl/journaal/3478212_s03e19-hack-bij-leverancier-stadspas-en-cadeaukaart-plat</loc>
+    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/3484659_666-lekken-in-windows-10-gedicht-krijgt-jouw-pc-de-update</loc>
     <news:news>
       <news:publication>
         <news:name>Cybercrimeinfo</news:name>
         <news:language>nl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>S03E19: Hack bij leverancier, stadspas en cadeaukaart plat</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3476498_verdachte-gezocht-na-bankhelpdeskfraude-in-woerden</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Verdachte gezocht na bankhelpdeskfraude in Woerden</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3475282_ketenlek-als-je-gegevens-lekken-bij-een-onbekend-bedrijf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Ketenlek, als je gegevens lekken bij een onbekend bedrijf</news:title>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>666 lekken in Windows 10 gedicht, krijgt jouw pc de update?</news:title>
     </news:news>
   </url>
 
