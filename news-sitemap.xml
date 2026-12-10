@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3485735_vrouw-gezocht-na-bankhelpdeskfraude-in-gulpen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cybercrimeinfo</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Vrouw gezocht na bankhelpdeskfraude in Gulpen</news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/hacking/3484659_666-lekken-in-windows-10-gedicht-krijgt-jouw-pc-de-update</loc>
     <news:news>
       <news:publication>
