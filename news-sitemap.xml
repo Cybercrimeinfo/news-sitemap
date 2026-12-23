@@ -3,50 +3,14 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
-    <loc>https://www.ccinfo.nl/journaal/3496532_s03e21-akira-offline-en-de-hulp-bij-een-hack-raakt-op</loc>
+    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3502353_identiteitskaartgegevens-gestolen-bij-bpost-wat-nu</loc>
     <news:news>
       <news:publication>
         <news:name>Cybercrimeinfo</news:name>
         <news:language>nl</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>S03E21: Akira offline, en de hulp bij een hack raakt op</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3495183_meer-dan-500-datalekken-in-een-week-wat-kun-je-zelf-doen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Meer dan 500 datalekken in één week, wat kun je zelf doen?</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3494615_vrouw-gezocht-na-oplichting-door-nepagent-in-haarlem</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Vrouw gezocht na oplichting door nepagent in Haarlem</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3493772_het-bericht-kent-je-echte-boeking-en-kan-toch-nep-zijn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Het bericht kent je echte boeking en kan toch nep zijn</news:title>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Identiteitskaartgegevens gestolen bij Bpost, wat nu?</news:title>
     </news:news>
   </url>
 
