@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.ccinfo.nl/journaal/3504649_s03e22-datalek-bij-bpost-en-de-leverancier-die-u-niet-kende</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cybercrimeinfo</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>S03E22: Datalek bij Bpost en de leverancier die u niet kende</news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3503675_verdachte-gezocht-na-bankhelpdeskfraude-in-aarle-rixtel</loc>
     <news:news>
       <news:publication>
