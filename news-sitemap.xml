@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3505829_het-jaar-2026-in-cybercrime-en-wat-we-voor-2027-verwachten</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cybercrimeinfo</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Het jaar 2026 in cybercrime, en wat we voor 2027 verwachten</news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.ccinfo.nl/journaal/3504649_s03e22-datalek-bij-bpost-en-de-leverancier-die-u-niet-kende</loc>
     <news:news>
       <news:publication>
@@ -23,18 +35,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Verdachte gezocht na bankhelpdeskfraude in Aarle-Rixtel</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/bibliotheek/datalek-gegevensdiefstal/3502353_identiteitskaartgegevens-gestolen-bij-bpost-wat-nu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Identiteitskaartgegevens gestolen bij Bpost, wat nu?</news:title>
     </news:news>
   </url>
 
