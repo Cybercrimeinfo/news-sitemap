@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3509522_je-bank-is-offline-wat-betekent-dat-voor-je-geld</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cybercrimeinfo</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Je bank is offline, wat betekent dat voor je geld?</news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3506706_betaalpas-tegen-je-telefoon-houden-hang-meteen-op</loc>
     <news:news>
       <news:publication>
@@ -11,30 +23,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Betaalpas tegen je telefoon houden? Hang meteen op</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3505829_het-jaar-2026-in-cybercrime-en-wat-we-voor-2027-verwachten</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Het jaar 2026 in cybercrime, en wat we voor 2027 verwachten</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/journaal/3504649_s03e22-datalek-bij-bpost-en-de-leverancier-die-u-niet-kende</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>S03E22: Datalek bij Bpost en de leverancier die u niet kende</news:title>
     </news:news>
   </url>
 
