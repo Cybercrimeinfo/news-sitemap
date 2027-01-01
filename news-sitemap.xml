@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.ccinfo.nl/journaal/3513611_s03e23-bank-offline-is-niet-hetzelfde-als-geld-kwijt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cybercrimeinfo</news:name>
+        <news:language>nl</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>S03E23: Bank offline is niet hetzelfde als geld kwijt</news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.ccinfo.nl/menu-nieuws-trends/opsporing/gezochte-personen-cybercrime/3511773_verdachte-gezocht-na-oplichting-door-nepagent-in-deurne</loc>
     <news:news>
       <news:publication>
@@ -11,18 +23,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Verdachte gezocht na oplichting door nepagent in Deurne</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.ccinfo.nl/menu-onderwijs-ontwikkeling/cybercrime/3509522_je-bank-is-offline-wat-betekent-dat-voor-je-geld</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cybercrimeinfo</news:name>
-        <news:language>nl</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Je bank is offline, wat betekent dat voor je geld?</news:title>
     </news:news>
   </url>
 
